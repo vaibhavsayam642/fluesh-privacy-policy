@@ -4,6 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fluesh Privacy Policy explaining how Gmail information is accessed and processed by the Fluesh Chrome Extension.">
   <title>Fluesh - Privacy Policy</title>
   <style>
     body {
@@ -22,11 +23,16 @@
     }
     h1, h2 { color: #142b50; }
     a { color: #2563eb; }
+    @media (max-width: 600px) {
+      body { margin: 10px auto; padding: 10px; }
+      main { padding: 20px; }
+    }
   </style>
 </head>
 <body>
 <main>
   <h1>Fluesh Privacy Policy</h1>
+
   <p><strong>Developer:</strong> Vaibhav Gulab Sayam</p>
   <p><strong>Effective Date:</strong> December 4, 2026</p>
   <p><strong>Contact:</strong>
@@ -61,19 +67,38 @@
   to Fluesh backend servers or Render.</p>
 
   <h2>5. Data Storage and Security</h2>
-  <p>Gmail information is processed within the browser.
-  [DEVELOPER: Specify whether any information is retained
-  in browser storage, what information is stored, and
-  how users can delete it.]</p>
+  <p>Fluesh processes Gmail message content and metadata
+  temporarily in the user's browser memory (RAM).</p>
+
+  <p>Gmail message content and metadata are not
+  intentionally stored in persistent browser storage,
+  databases, or Fluesh backend servers.</p>
+
+  <p>Temporary in-memory Gmail data is held only while
+  required for the extension's functionality and is
+  released when no longer needed or when the relevant
+  browser context is terminated.</p>
+
   <p>Reasonable measures are taken to protect information
-  handled by the extension.</p>
+  during processing.</p>
 
   <h2>6. Third-Party Services</h2>
-  <p>Fluesh uses Google Gmail APIs with user authorization.
-  Its backend infrastructure may use Render, but Gmail
-  information is not sent to that backend.</p>
-  <p>[DEVELOPER: Disclose any other services that receive
-  user or technical information, if applicable.]</p>
+  <p>Fluesh integrates with the following Google services:</p>
+
+  <ul>
+    <li><strong>Google Gmail API:</strong>
+    Used to access Gmail messages and related information
+    with the user's authorization.</li>
+
+    <li><strong>Google OAuth and Chrome Identity API:</strong>
+    Used to authenticate users and obtain authorization
+    to access their Gmail accounts.</li>
+  </ul>
+
+  <p>Authentication and Gmail API requests use Google's
+  services. Gmail message content and metadata are
+  processed locally within the user's browser and are
+  not transmitted to Fluesh backend servers hosted on Render.</p>
 
   <h2>7. Data Sharing</h2>
   <p>Fluesh does not sell Gmail information or share it
@@ -99,9 +124,13 @@
 
   <h2>12. Contact</h2>
   <p>For privacy questions or data requests, contact:</p>
-  <p>Vaibhav Gulab Sayam<br>
-  <a href="mailto:vaibhavsayam642@gmail.com">
-  vaibhavsayam642@gmail.com</a></p>
+
+  <p>
+    Vaibhav Gulab Sayam<br>
+    <a href="mailto:vaibhavsayam642@gmail.com">
+      vaibhavsayam642@gmail.com
+    </a>
+  </p>
 </main>
 </body>
 </html>
