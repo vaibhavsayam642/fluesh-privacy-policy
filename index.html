@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -46,14 +46,17 @@
   manage, organize and clean up their Gmail inbox.</p>
 
   <h2>2. Information Accessed</h2>
-  <p>With user authorization, Fluesh may access Gmail
-  information required for its features, including:</p>
+  <p>With user authorization, Fluesh accesses only the Gmail
+  information required for its inbox management features,
+  including:</p>
   <ul>
     <li>Sender names and email addresses</li>
-    <li>Email subjects and message content</li>
-    <li>Email message IDs and timestamps</li>
+    <li>Email message IDs</li>
+    <li>Email dates and timestamps</li>
     <li>Gmail labels and categories</li>
   </ul>
+  <p>In its current implementation, Fluesh does not access
+  email subjects or message body content.</p>
 
   <h2>3. How Information Is Used</h2>
   <p>This information is used only to provide inbox
@@ -63,42 +66,43 @@
   <h2>4. Local Processing</h2>
   <p>Gmail-related information accessed by Fluesh is
   processed locally within the user's browser.
-  Gmail message content and metadata are not transmitted
-  to Fluesh backend servers or Render.</p>
+  Gmail metadata is not transmitted to Fluesh backend
+  servers or Render.</p>
 
   <h2>5. Data Storage and Security</h2>
-  <p>Fluesh processes Gmail message content and metadata
-  temporarily in the user's browser memory (RAM).</p>
+  <p>Gmail metadata accessed by Fluesh is processed
+  temporarily in the extension's browser runtime memory.</p>
 
-  <p>Gmail message content and metadata are not
-  intentionally stored in persistent browser storage,
-  databases, or Fluesh backend servers.</p>
+  <p>Gmail metadata is not intentionally stored in
+  persistent browser storage, databases, or Fluesh backend
+  servers.</p>
 
   <p>Temporary in-memory Gmail data is held only while
   required for the extension's functionality and is
   released when no longer needed or when the relevant
   browser context is terminated.</p>
 
-  <p>Reasonable measures are taken to protect information
-  during processing.</p>
+  <p>Google authentication tokens are managed through
+  Chrome Identity API. Users can revoke access through
+  their Google Account security settings.</p>
 
   <h2>6. Third-Party Services</h2>
   <p>Fluesh integrates with the following Google services:</p>
 
   <ul>
     <li><strong>Google Gmail API:</strong>
-    Used to access Gmail messages and related information
-    with the user's authorization.</li>
+    Used to retrieve authorized Gmail metadata and move
+    user-selected messages to Gmail Trash when requested.</li>
 
     <li><strong>Google OAuth and Chrome Identity API:</strong>
-    Used to authenticate users and obtain authorization
-    to access their Gmail accounts.</li>
+    Used to authenticate users and manage authorization
+    for Gmail access.</li>
   </ul>
 
-  <p>Authentication and Gmail API requests use Google's
-  services. Gmail message content and metadata are
-  processed locally within the user's browser and are
-  not transmitted to Fluesh backend servers hosted on Render.</p>
+  <p>Google services process authentication and Gmail API
+  requests. Gmail metadata is processed locally within
+  the user's browser and is not transmitted to Fluesh
+  backend servers hosted on Render.</p>
 
   <h2>7. Data Sharing</h2>
   <p>Fluesh does not sell Gmail information or share it
@@ -106,13 +110,15 @@
   is not used for personalized advertising.</p>
 
   <h2>8. Google API Limited Use</h2>
-  <p>The use of information received from Google APIs
-  will adhere to the Google API Services User Data Policy,
-  including the Limited Use requirements.</p>
+  <p>Fluesh's use and transfer of information received
+  from Google APIs will adhere to the Google API Services
+  User Data Policy, including the Limited Use requirements.</p>
 
   <h2>9. User Control</h2>
   <p>Users can revoke Fluesh's Google Account access
-  through their Google Account security settings.</p>
+  through their Google Account security settings.
+  Users can also choose which messages to move to
+  Gmail Trash using the extension's features.</p>
 
   <h2>10. Children's Privacy</h2>
   <p>Fluesh is not specifically designed for children
@@ -134,3 +140,4 @@
 </main>
 </body>
 </html>
+```
